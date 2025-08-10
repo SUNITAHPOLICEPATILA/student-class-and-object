@@ -35,5 +35,13 @@ private:
     }
 };
 
+int main() {
+    Student s1;
+    s1.getDetails();
+    s1.calculateGrade();
+    s1.displayResult();
+
+    return 0;
+}
 
 
