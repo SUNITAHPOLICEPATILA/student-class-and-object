@@ -3,4 +3,45 @@ using namespace std;
 
 class Student {
 private:
+    string name;
+    int marks;
+    char grade;
+
+ public:
+    void getDetails() {
+        cout << "Enter student name: ";
+        cin >> name;
+        cout << "Enter marks (out of 100): ";
+        cin >> marks;
+    }
+
+    void calculateGrade() {
+        if (marks >= 90)
+            grade = 'A';
+        else if (marks >= 80)
+            grade = 'B';
+        else if (marks >= 70)
+            grade = 'C';
+        else if (marks >= 60)
+            grade = 'D';
+        else
+            grade = 'F';
+    }
+
+    void displayResult() {
+        cout << "Student Name: " << name << endl;
+        cout << "Marks: " << marks << endl;
+        cout << "Grade: " << grade << endl;
+    }
+};
+
+int main() {
+    Student s1;
+    s1.getDetails();
+    s1.calculateGrade();
+    s1.displayResult();
+
+    return 0;
+}
+
 
